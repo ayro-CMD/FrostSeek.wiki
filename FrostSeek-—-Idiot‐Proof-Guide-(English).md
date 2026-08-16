@@ -1,5 +1,3 @@
-
-FrostSeek — Idiot-Proof Guide (English)
 Welcome to FrostSeek, the addon that helps you find a group (LFG) and find members (LFM) in World of Warcraft — Ascension, 3.3.5 and classic servers.
 This guide is written for people who have never used an addon before. Read one section at a time and you'll be fine.
 ---
